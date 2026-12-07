@@ -49,7 +49,7 @@ Full metrics, including CV PR-AUC and selected hyperparameters, are in `results/
 
 ## Limitations
 
-No formal hypothesis testing was performed (scikit-learn's `LogisticRegression` doesn't report p-values or confidence intervals). MEPS survey weights were used to construct the target but not passed into any model's `.fit()` call, so models themselves fit on the unweighted sample. The uninsured odds ratio should be read as an association, not a causal claim. No fairness audit across race or ethnicity was performed. The analysis is cross-sectional, using a single MEPS panel year.
+No formal significance testing was performed (scikit-learn's `LogisticRegression` doesn't report p-values or confidence intervals). MEPS survey weights were used to construct the target but not passed into any model's `.fit()` call, so models themselves fit on the unweighted sample. The uninsured odds ratio should be read as an association, not a causal claim. No fairness audit across race or ethnicity was performed. The analysis is cross-sectional, using a single MEPS panel year.
 
 ## Repository structure
 
