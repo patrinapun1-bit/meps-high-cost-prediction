@@ -44,7 +44,7 @@ Full metrics, including CV PR-AUC and selected hyperparameters, are in `results/
 **Key findings:**
 
 - Adding chronic-condition indicators improved PR-AUC by 59% to 81% across all three algorithms. The best model (logistic regression, demographics + conditions) reached a PR-AUC of 0.174 against a 0.0561 chance baseline, about 3.1 times better than chance.
-- Comparing odds ratios from the logistic regression model across both feature sets: age's odds ratio shrank substantially (1.72 → 1.35) once chronic conditions were added, consistent with age partly acting as a proxy for illness burden. The uninsured odds ratio, by contrast, barely moved (0.125 → 0.141), and income-category odds ratios stayed in a stable 0.6–0.8 range across both models — suggesting these disparities are not primarily explained by the seven chronic conditions measured here.
+- Comparing odds ratios from the logistic regression model across both feature sets: age's odds ratio shrank substantially (1.72 → 1.35) once chronic conditions were added, consistent with age partly acting as a proxy for illness burden. The uninsured odds ratio, by contrast, barely moved (0.125 → 0.141), and income-category odds ratios stayed in a stable 0.6–0.9 range across both models — suggesting these disparities are not primarily explained by the seven chronic conditions measured here.
 - For the decision tree and random forest models, age and comorbidity count were consistently the two most influential features.
 
 ## Limitations
