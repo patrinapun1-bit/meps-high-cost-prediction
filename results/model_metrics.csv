@@ -1,0 +1,7 @@
+feature_set,algorithm,roc_auc,pr_auc,cv_pr_auc,best_hyperparameters,test_precision_at_top10pct,test_recall_at_top10pct,pct_flagged
+Demographics only,Logistic Regression,0.687,0.096,,,0.117,0.205,9.83%
+Demographics only,Decision Tree,0.669,0.087,0.086,max_depth=5,0.107,0.244,12.81%
+Demographics only,Random Forest,0.679,0.096,0.095,"min_samples_leaf=20, max_features=sqrt",0.090,0.174,10.89%
+Demographics + Conditions,Logistic Regression,0.761,0.174,,,0.179,0.310,9.74%
+Demographics + Conditions,Decision Tree,0.730,0.139,0.116,max_depth=5,0.193,0.283,8.22%
+Demographics + Conditions,Random Forest,0.752,0.153,0.146,"min_samples_leaf=20, max_features=sqrt",0.174,0.326,10.52%
